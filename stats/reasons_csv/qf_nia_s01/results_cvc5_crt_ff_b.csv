@@ -1,0 +1,556 @@
+File,Path,Result,Reason,Reason text,Incomplete,Runtime (s)
+Stroeder_15__2Nested_true-termination.c__p20189_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__2Nested_true-termination.c__p20189_terminationG_0.smt2,SAT,,,,96.5479
+Stroeder_15__AliasDarteFeautrierGonnord-SAS2010-complex_true-termination.c__term_unfeasibility_0_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__AliasDarteFeautrierGonnord-SAS2010-complex_true-termination.c__term_unfeasibility_0_0.smt2,UNSAT,,,,3.4006
+Stroeder_15__BradleyMannaSipma-CAV2005-Fig1_true-termination.c__p20786_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__BradleyMannaSipma-CAV2005-Fig1_true-termination.c__p20786_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex2.02_false-termination.c__p21028_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex2.02_false-termination.c__p21028_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex2.09_true-termination.c__p21242_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex2.09_true-termination.c__p21242_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex2.12_false-termination.c__p21362_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex2.12_false-termination.c__p21362_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex2.18_true-termination.c__p21582_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex2.18_true-termination.c__p21582_terminationG_0.smt2,SAT,,,,1.8823
+Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex3.06_false-termination.c__p21897_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex3.06_false-termination.c__p21897_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex3.06_false-termination.c__p21993_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Ex3.06_false-termination.c__p21993_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Fig1_true-termination.c__p22148_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__ChenFlurMukhopadhyay-SAS2012-Fig1_true-termination.c__p22148_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__ComplxStruc.c__p22351_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__ComplxStruc.c__p22351_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__DivWithoutMinus.c__p22516_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__DivWithoutMinus.c__p22516_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__Even.c__p22678_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__Even.c__p22678_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__Fibonacci.c__p22893_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__Fibonacci.c__p22893_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__GCD.c__p23211_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__GCD.c__p23211_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__GulwaniJainKoskinen-PLDI2009-Fig1_true-termination.c__p23268_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__GulwaniJainKoskinen-PLDI2009-Fig1_true-termination.c__p23268_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__GulwaniJainKoskinen-PLDI2009-Fig1_true-termination.c__p23435_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__GulwaniJainKoskinen-PLDI2009-Fig1_true-termination.c__p23435_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__GulwaniJainKoskinen-PLDI2009-Fig1_true-termination.c__p23602_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__GulwaniJainKoskinen-PLDI2009-Fig1_true-termination.c__p23602_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__GulwaniJainKoskinen-PLDI2009-Fig1_true-termination.c__p23748_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__GulwaniJainKoskinen-PLDI2009-Fig1_true-termination.c__p23748_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__LeikeHeizmann-TACAS2014-Fig1_true-termination.c__p24009_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__LeikeHeizmann-TACAS2014-Fig1_true-termination.c__p24009_terminationG_0.smt2,SAT,,,,47.692
+Stroeder_15__Marbie1.c__p24190_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__Marbie1.c__p24190_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__Middle.c__p24329_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__Middle.c__p24329_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__MirrorIntervSim.c__p24464_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__MirrorIntervSim.c__p24464_terminationG_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),315.142
+Stroeder_15__NO_12.c__p24726_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__NO_12.c__p24726_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__Narrowing.c__p24530_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__Narrowing.c__p24530_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__NonTermination4_false-termination.c__p24950_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__NonTermination4_false-termination.c__p24950_terminationG_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),320.407
+Stroeder_15__NonTerminationSimple6_false-termination.c__p25125_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__NonTerminationSimple6_false-termination.c__p25125_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__Pure3Phase_true-termination.c__p25507_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__Pure3Phase_true-termination.c__p25507_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__UpAndDown.c__p26198_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__UpAndDown.c__p26198_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__WhileNested.c__terminationQ_1_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__WhileNested.c__terminationQ_1_0.smt2,UNSAT,,,,7.6323
+Stroeder_15__svcomp_ex2.c__p25832_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__svcomp_ex2.c__p25832_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__svcomp_ex2.c__p25916_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__svcomp_ex2.c__p25916_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Stroeder_15__svcomp_ex2.c__p25994_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Stroeder_15__svcomp_ex2.c__p25994_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Ton_Chanh_15__Bangalore_v3_false-termination.c__p26642_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Ton_Chanh_15__Bangalore_v3_false-termination.c__p26642_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Ton_Chanh_15__Copenhagen_disj_true-termination.c__p26846_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Ton_Chanh_15__Copenhagen_disj_true-termination.c__p26846_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Ton_Chanh_15__Hanoi_3vars_false-termination.c__p26972_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Ton_Chanh_15__Hanoi_3vars_false-termination.c__p26972_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Ton_Chanh_15__Hanoi_plus_false-termination.c__p27061_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Ton_Chanh_15__Hanoi_plus_false-termination.c__p27061_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Ton_Chanh_15__Hanoi_plus_false-termination.c__p27184_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Ton_Chanh_15__Hanoi_plus_false-termination.c__p27184_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Ton_Chanh_15__Mysore_false-termination.c__p27269_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Ton_Chanh_15__Mysore_false-termination.c__p27269_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+Ton_Chanh_15__Singapore_v1_false-termination.c__p27387_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/CInteger/Ton_Chanh_15__Singapore_v1_false-termination.c__p27387_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Alternate.jar-obl-10__terminationS_9_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Alternate.jar-obl-10__terminationS_9_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Choose.jar-obl-8__term_unfeasibility_0_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Choose.jar-obl-8__term_unfeasibility_0_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Count.jar-obl-10__p28154_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Count.jar-obl-10__p28154_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Distances.jar-obl-19__terminationS_0_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Distances.jar-obl-19__terminationS_0_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__DivMinus.jar-obl-11__p28557_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__DivMinus.jar-obl-11__p28557_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__DivTernary2.jar-obl-9__p28623_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__DivTernary2.jar-obl-9__p28623_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Domino.jar-obl-27__terminationS_1_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Domino.jar-obl-27__terminationS_1_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Et4-rec.jar-obl-8__p28982_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Et4-rec.jar-obl-8__p28982_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__FibSLR.jar-obl-8__p29341_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__FibSLR.jar-obl-8__p29341_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__FlattenRTA.jar-obl-10__p29462_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__FlattenRTA.jar-obl-10__p29462_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),302.9943
+From_AProVE_2014__FlattenTreeListRec.jar-obl-10__p29596_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__FlattenTreeListRec.jar-obl-10__p29596_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Graph.jar-obl-17__p29785_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Graph.jar-obl-17__p29785_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__KnapsackDP.jar-obl-11__p9948_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__KnapsackDP.jar-obl-11__p9948_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__LinkedList.jar-obl-10__p10076_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__LinkedList.jar-obl-10__p10076_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Main.jar-obl-11__p10712_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Main.jar-obl-11__p10712_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__MainDelete.jar-obl-10__p10382_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__MainDelete.jar-obl-10__p10382_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__MainFind.jar-obl-10__p10580_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__MainFind.jar-obl-10__p10580_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Matrix.jar-obl-16__p10788_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Matrix.jar-obl-16__p10788_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Matrix.jar-obl-16__term_unfeasibility_1_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Matrix.jar-obl-16__term_unfeasibility_1_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__MysteriousProgram.jar-obl-12__terminationS_19_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__MysteriousProgram.jar-obl-12__terminationS_19_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__NO_10.jar-obl-8__p11302_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__NO_10.jar-obl-8__p11302_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__NO_13.jar-obl-8__p11403_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__NO_13.jar-obl-8__p11403_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__NonPeriodicNonterm2.jar-obl-8__p11531_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__NonPeriodicNonterm2.jar-obl-8__p11531_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Queen.jar-obl-10__p11806_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Queen.jar-obl-10__p11806_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Round3.jar-obl-8__p11902_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Round3.jar-obl-8__p11902_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__SortCount.jar-obl-10__p12141_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__SortCount.jar-obl-10__p12141_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__SortCount.jar-obl-10__p12263_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__SortCount.jar-obl-10__p12263_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__TaylorSeriesIte.jar-obl-13__terminationS_3_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__TaylorSeriesIte.jar-obl-13__terminationS_3_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__TerminatorRec04.jar-obl-9__p12630_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__TerminatorRec04.jar-obl-9__p12630_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Test13Loops.jar-obl-10__p12737_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Test13Loops.jar-obl-10__p12737_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Test4.jar-obl-10__terminationS_20_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Test4.jar-obl-10__terminationS_20_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Test6.jar-obl-13__p12876_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Test6.jar-obl-13__p12876_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Test6.jar-obl-13__terminationS_46_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Test6.jar-obl-13__terminationS_46_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__TriTas.jar-obl-12__p13024_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__TriTas.jar-obl-12__p13024_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Velroyen08-alternKonv.jar-obl-8__p13295_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-alternKonv.jar-obl-8__p13295_terminationG_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),308.4403
+From_AProVE_2014__Velroyen08-convLower.jar-obl-8__p13466_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-convLower.jar-obl-8__p13466_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Velroyen08-ex04.jar-obl-8__p13643_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-ex04.jar-obl-8__p13643_terminationG_0.smt2,UNSAT,,,,13.0879
+From_AProVE_2014__Velroyen08-factorial.jar-obl-8__p13806_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-factorial.jar-obl-8__p13806_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Velroyen08-fib.jar-obl-8__p13894_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-fib.jar-obl-8__p13894_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Velroyen08-flip2.jar-obl-8__p13975_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-flip2.jar-obl-8__p13975_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Velroyen08-middle.jar-obl-8__p14204_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-middle.jar-obl-8__p14204_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Velroyen08-mirrorInterv.jar-obl-8__p14292_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-mirrorInterv.jar-obl-8__p14292_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Velroyen08-plait.jar-obl-8__terminationQ_0_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-plait.jar-obl-8__terminationQ_0_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__Velroyen08-whileBreak.jar-obl-8__p14671_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__Velroyen08-whileBreak.jar-obl-8__p14671_terminationG_0.smt2,UNSAT,,,,5.4432
+From_AProVE_2014__alternDivWide_rec.jar-obl-8__p27602_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__alternDivWide_rec.jar-obl-8__p27602_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__cousot_rec.jar-obl-8__p28268_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__cousot_rec.jar-obl-8__p28268_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__cousot_rec.jar-obl-8__p28344_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__cousot_rec.jar-obl-8__p28344_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__ex03_rec.jar-obl-8__p29145_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__ex03_rec.jar-obl-8__p29145_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__flip_rec.jar-obl-8__p29676_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__flip_rec.jar-obl-8__p29676_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p4472_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p4472_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p4577_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p4577_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p4670_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p4670_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p4775_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p4775_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p4854_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p4854_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),327.3279
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p4953_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p4953_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p5050_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p5050_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),302.3999
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p5135_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p5135_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),307.8065
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p5226_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p5226_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreate.jar-obl-10__p5317_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__p5317_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreate.jar-obl-10__terminationS_3_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreate.jar-obl-10__terminationS_3_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p29942_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p29942_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30062_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30062_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30164_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30164_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30267_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30267_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30370_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30370_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30455_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30455_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30554_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30554_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30655_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30655_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),304.8934
+From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30753_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateClear.jar-obl-11__p30753_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p30841_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p30841_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p30936_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p30936_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31036_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31036_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31123_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31123_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31235_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31235_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31330_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31330_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31434_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31434_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31549_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31549_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31635_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31635_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31746_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31746_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31845_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsKey.jar-obl-11__p31845_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p31934_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p31934_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32021_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32021_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32124_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32124_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32223_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32223_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32313_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32313_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32414_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32414_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32504_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32504_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p325_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p325_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32691_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p32691_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p350_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p350_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p442_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateContainsValue.jar-obl-11__p442_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p1616_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p1616_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p1731_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p1731_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p1878_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p1878_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),314.449
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2026_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2026_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2201_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2201_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2332_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2332_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2481_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2481_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2586_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2586_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2685_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2685_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2795_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIsEmpty.jar-obl-10__p2795_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p2893_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p2893_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p3003_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p3003_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),320.9466
+From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p3102_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p3102_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p3186_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p3186_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p3296_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIteratorEntryLoop.jar-obl-12__p3296_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateIteratorKeyLoop.jar-obl-12__p3697_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateIteratorKeyLoop.jar-obl-12__p3697_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5515_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5515_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),309.3341
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5624_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5624_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),312.9411
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5719_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5719_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),326.4981
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5841_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5841_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5939_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p5939_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),324.3817
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6051_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6051_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6158_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6158_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6260_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6260_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6364_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6364_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6473_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreatePut.jar-obl-10__p6473_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),316.7699
+From_AProVE_2014__juHashMapCreateRemove.jar-obl-11__p6612_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateRemove.jar-obl-11__p6612_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateRemove.jar-obl-11__p6746_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateRemove.jar-obl-11__p6746_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateRemove.jar-obl-11__p6848_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateRemove.jar-obl-11__p6848_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateRemove.jar-obl-11__p6968_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateRemove.jar-obl-11__p6968_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7069_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7069_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7171_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7171_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7279_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7279_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7369_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7369_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7478_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7478_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7571_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juHashMapCreateSize.jar-obl-10__p7571_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAll.jar-obl-11__p9385_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAll.jar-obl-11__p9385_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAll.jar-obl-11__p9458_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAll.jar-obl-11__p9458_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAll.jar-obl-11__p9548_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAll.jar-obl-11__p9548_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAll.jar-obl-11__terminationS_2_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAll.jar-obl-11__terminationS_2_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7714_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7714_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7775_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7775_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7825_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7825_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7875_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7875_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7948_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p7948_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8020_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8020_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8110_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8110_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8184_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8184_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8236_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8236_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8295_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8295_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8362_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8362_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8422_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8422_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8488_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8488_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8566_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8566_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8653_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8653_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8713_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8713_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8768_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8768_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8827_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8827_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8897_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8897_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8960_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p8960_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9025_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9025_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9114_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9114_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9176_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9176_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9233_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9233_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9296_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateAddAllAt.jar-obl-17__p9296_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateContainsAll.jar-obl-11__terminationS_0_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateContainsAll.jar-obl-11__terminationS_0_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateLastIndexOf.jar-obl-16__term_unfeasibility_9_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateLastIndexOf.jar-obl-16__term_unfeasibility_9_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__juLinkedListCreateRemoveLastOccurrence.jar-obl-16__term_unfeasibility_8_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__juLinkedListCreateRemoveLastOccurrence.jar-obl-16__term_unfeasibility_8_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__narrowing_rec.jar-obl-8__p11062_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__narrowing_rec.jar-obl-8__p11062_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__sunset_rec.jar-obl-8__p12392_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__sunset_rec.jar-obl-8__p12392_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_AProVE_2014__upAndDown_rec.jar-obl-8__terminationS_0_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_AProVE_2014__upAndDown_rec.jar-obl-8__terminationS_0_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__2.t2__p15332_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__2.t2__p15332_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),301.3442
+From_T2__Prim_4.t2__p8011_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__Prim_4.t2__p8011_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__afagp-fail.t2__p15460_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__afagp-fail.t2__p15460_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__afagp-fail.t2_fixed__p15429_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__afagp-fail.t2_fixed__p15429_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__agafp.t2__p15643_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__agafp.t2__p15643_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__agafp.t2_fixed__terminationQ_4_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__agafp.t2_fixed__terminationQ_4_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.473
+From_T2__apchild-accepted-fail.t2_fixed__p15777_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__apchild-accepted-fail.t2_fixed__p15777_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__apchild-accepted-fail.t2_fixed__terminationQ_2_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__apchild-accepted-fail.t2_fixed__terminationQ_2_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__apchild-accepted.t2__p16355_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__apchild-accepted.t2__p16355_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__apchild-accepted.t2_fixed__terminationS_2_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__apchild-accepted.t2_fixed__terminationS_2_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__apchild-live.t2__p16680_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__apchild-live.t2__p16680_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__apchild-live.t2_fixed__p16517_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__apchild-live.t2_fixed__p16517_safety_0.smt2,UNSAT,,,,25.0036
+From_T2__apchild-live.t2_fixed__p16605_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__apchild-live.t2_fixed__p16605_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__apchildlive-succeed.t2__terminationS_35_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__apchildlive-succeed.t2__terminationS_35_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__bakery.t2__p17062_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__bakery.t2__p17062_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__bakery.t2__p17139_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__bakery.t2__p17139_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__bio.t2__term_unfeasibility_0_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__bio.t2__term_unfeasibility_0_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__brp_withassume.t2__p17434_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__brp_withassume.t2__p17434_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__bs.t2_fixed__p17459_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__bs.t2_fixed__p17459_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__byron-4.t2__p17605_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__byron-4.t2__p17605_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__byron-4.t2__p17686_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__byron-4.t2__p17686_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__compress.t2__p17883_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__compress.t2__p17883_terminationG_0.smt2,UNSAT,,,,43.459
+From_T2__consts2.t2__p18096_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__consts2.t2__p18096_terminationG_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.8644
+From_T2__consts4.t2__p18346_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__consts4.t2__p18346_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__consts5.t2__p18511_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__consts5.t2__p18511_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__cover.t2__term_unfeasibility_2_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__cover.t2__term_unfeasibility_2_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__db2.t2__terminationS_18_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__db2.t2__terminationS_18_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__db2.t2_fixed__terminationS_23_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__db2.t2_fixed__terminationS_23_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__db3.t2__terminationS_42_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__db3.t2__terminationS_42_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__dead.neg-st88b-succeed.t2__p18796_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__dead.neg-st88b-succeed.t2__p18796_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__disj_nightmare.t2__p18952_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__disj_nightmare.t2__p18952_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__edn.t2__p19668_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__edn.t2__p19668_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__edn.t2__p19936_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__edn.t2__p19936_safety_0.smt2,UNSAT,,,,78.1961
+From_T2__edn.t2__p20184_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__edn.t2__p20184_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__edn.t2__p20350_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__edn.t2__p20350_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),309.7848
+From_T2__edn.t2__p20585_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__edn.t2__p20585_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),306.2454
+From_T2__edn.t2__p20762_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__edn.t2__p20762_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),324.1468
+From_T2__edn.t2__p20942_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__edn.t2__p20942_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),312.9328
+From_T2__edn.t2__terminationS_3_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__edn.t2__terminationS_3_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__eric2.t2__p22032_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__eric2.t2__p22032_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex16.t2__p22234_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex16.t2__p22234_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex19.t2__p22324_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex19.t2__p22324_terminationG_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.708
+From_T2__ex36.t2__p25334_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p25334_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p26178_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p26178_safety_0.smt2,SAT,,,,142.7508
+From_T2__ex36.t2__p27401_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p27401_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p28312_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p28312_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p28666_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p28666_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p29027_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p29027_safety_0.smt2,SAT,,,,259.6975
+From_T2__ex36.t2__p29441_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p29441_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p29829_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p29829_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p30353_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p30353_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p30645_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p30645_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p31137_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p31137_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),301.7111
+From_T2__ex36.t2__p31491_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p31491_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p31743_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p31743_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2__p31967_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2__p31967_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2_fixed__p22715_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2_fixed__p22715_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2_fixed__p23295_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2_fixed__p23295_safety_0.smt2,UNSOLVED,INTERRUPTED,,,197.3806
+From_T2__ex36.t2_fixed__p23683_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2_fixed__p23683_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ex36.t2_fixed__p24462_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ex36.t2_fixed__p24462_safety_0.smt2,SAT,,,,7.2486
+From_T2__firewire.t2__p32298_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__firewire.t2__p32298_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__florian_sas2.t2__p32375_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__florian_sas2.t2__p32375_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__florian_sumit.t2__p32434_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__florian_sumit.t2__p32434_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__foo.t2__terminationS_31_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__foo.t2__terminationS_31_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fourn.c.i.fourn.pl.t2.nor.t2.rlgfixed.t2__p32653_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fourn.c.i.fourn.pl.t2.nor.t2.rlgfixed.t2__p32653_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun1.t2__p811_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun1.t2__p811_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun1.t2_fixed__p727_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun1.t2_fixed__p727_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun10b.t2__p351_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun10b.t2__p351_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun1b.t2__p643_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun1b.t2__p643_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun1b.t2_fixed__p511_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun1b.t2_fixed__p511_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun4.t2_fixed__p939_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun4.t2_fixed__p939_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun6.t2_fixed__p1062_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun6.t2_fixed__p1062_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun9.t2__p1241_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun9.t2__p1241_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun9.t2__p1293_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun9.t2__p1293_edge_closing_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),318.5128
+From_T2__fun9.t2__p1343_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun9.t2__p1343_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun9.t2__p1389_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun9.t2__p1389_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun9.t2__p1441_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun9.t2__p1441_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__fun9.t2__terminationQ_0_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__fun9.t2__terminationQ_0_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__hqr.c.i.hqr.pl.t2.fixed.t2__terminationS_16_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__hqr.c.i.hqr.pl.t2.fixed.t2__terminationS_16_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__hqr.c.i.hqr.pl.t2.fixed.t2_fixed__p1614_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__hqr.c.i.hqr.pl.t2.fixed.t2_fixed__p1614_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__hqr.c.i.hqr.pl.t2.fixed.t2_fixed__terminationS_56_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__hqr.c.i.hqr.pl.t2.fixed.t2_fixed__terminationS_56_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__hqr.c.i.hqr.pl.t2.nor.t2.rlgfixed.t2__terminationS_35_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__hqr.c.i.hqr.pl.t2.nor.t2.rlgfixed.t2__terminationS_35_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__hqr.c.i.hqr.pl.t2.nor.t2.rlgfixed.t2_fixed__terminationS_26_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__hqr.c.i.hqr.pl.t2.nor.t2.rlgfixed.t2_fixed__terminationS_26_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__hqr.t2__p1783_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__hqr.t2__p1783_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__hqr.t2__terminationS_55_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__hqr.t2__terminationS_55_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__hqr.t2_fixed__terminationS_31_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__hqr.t2_fixed__terminationS_31_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__janne_complex.t2__p2021_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__janne_complex.t2__p2021_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__janne_complex.t2__p2170_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__janne_complex.t2__p2170_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__janne_complex.t2__p2277_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__janne_complex.t2__p2277_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__l1.t2__p2592_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__l1.t2__p2592_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__mc91.t2__p2797_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__mc91.t2__p2797_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__mc91.t2__p2876_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__mc91.t2__p2876_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__mc91test.t2__p2987_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__mc91test.t2__p2987_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__mc91test.t2__p3100_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__mc91test.t2__p3100_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__mc91test.t2__p3200_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__mc91test.t2__p3200_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__mc91test.t2__p3309_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__mc91test.t2__p3309_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-1.t2__p3815_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-1.t2__p3815_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-15a.t2_fixed__p3553_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-15a.t2_fixed__p3553_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-21.t2__p3888_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-21.t2__p3888_terminationG_0.smt2,UNSAT,,,,91.8402
+From_T2__n-21.t2__p3965_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-21.t2__p3965_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-3.t2__p4201_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-3.t2__p4201_terminationG_0.smt2,UNSAT,,,,9.1544
+From_T2__n-4.t2__p4555_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-4.t2__p4555_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-40.t2__p4327_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-40.t2__p4327_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-46.t2__p4387_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-46.t2__p4387_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-5.t2__p4637_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-5.t2__p4637_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-5.t2_fixed__p4595_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-5.t2_fixed__p4595_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-6.t2__p4853_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-6.t2__p4853_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-7.t2__p4990_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-7.t2__p4990_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-7.t2__p5069_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-7.t2__p5069_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-7.t2__p5145_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-7.t2__p5145_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n-7.t2_fixed__p4924_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n-7.t2_fixed__p4924_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__n_firewire_instrumented-PP.t2__p6186_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__n_firewire_instrumented-PP.t2__p6186_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__nakata.t2__p5299_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__nakata.t2__p5299_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__nakata.t2__terminationQ_7_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__nakata.t2__terminationQ_7_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__neg-e-acqrel-succeed.t2__p6057_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__neg-e-acqrel-succeed.t2__p6057_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__opt-tree.c.t2__p6343_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__opt-tree.c.t2__p6343_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__p-5.t2__p6859_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__p-5.t2__p6859_edge_closing_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),303.0937
+From_T2__p_armc.t2__terminationS_4_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__p_armc.t2__terminationS_4_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__pentagon.t2__p7071_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__pentagon.t2__p7071_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__pentagon.t2__p7180_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__pentagon.t2__p7180_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__pgarch.t2_fixed__terminationS_19_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__pgarch.t2_fixed__terminationS_19_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__polling.t2_fixed__p7335_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__polling.t2_fixed__p7335_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__polyrank4.t2__p7506_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__polyrank4.t2__p7506_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ppblock.t2__p7692_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ppblock.t2__p7692_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ppblockbug.t2__p7664_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ppblockbug.t2__p7664_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__ppblockterm.t2__p7915_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ppblockterm.t2__p7915_edge_closing_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),302.5744
+From_T2__prime.t2__p8293_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__prime.t2__p8293_terminationG_0.smt2,UNSOLVED,INTERRUPTED,,,66.3808
+From_T2__randomwalk.t2__p8429_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__randomwalk.t2__p8429_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__rev_nt2.t2_fixed__p8636_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__rev_nt2.t2_fixed__p8636_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),302.4995
+From_T2__rlft3.c.i.rlft3.pl.t2.fixed.t2__p8779_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__rlft3.c.i.rlft3.pl.t2.fixed.t2__p8779_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__rlft3.c.i.rlft3.pl.t2.fixed.t2__p8882_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__rlft3.c.i.rlft3.pl.t2.fixed.t2__p8882_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__rlft3.t2__p9023_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__rlft3.t2__p9023_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__rlft3.t2__p9102_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__rlft3.t2__p9102_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__rlft3.t2__term_unfeasibility_1_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__rlft3.t2__term_unfeasibility_1_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),315.1303
+From_T2__ruslan-benchmarks_misc_n-38.t2__p9261_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__ruslan-benchmarks_misc_n-38.t2__p9261_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2__p12773_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2__p12773_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2__p13055_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2__p13055_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2__p13276_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2__p13276_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2__p13607_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2__p13607_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2__p13827_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2__p13827_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2__p14156_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2__p14156_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2__p14363_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2__p14363_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2__p14985_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2__p14985_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),301.1056
+From_T2__s1-striped.t2_fixed__p10137_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2_fixed__p10137_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2_fixed__p10368_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2_fixed__p10368_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2_fixed__p10653_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2_fixed__p10653_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2_fixed__p10802_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2_fixed__p10802_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2_fixed__p11075_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2_fixed__p11075_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2_fixed__p11280_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2_fixed__p11280_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.7598
+From_T2__s1-striped.t2_fixed__p11831_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2_fixed__p11831_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1-striped.t2_fixed__p9634_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1-striped.t2_fixed__p9634_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2__p18235_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p18235_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2__p18721_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p18721_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2__p18968_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p18968_safety_0.smt2,UNSAT,,,,44.3751
+From_T2__s1.t2__p19227_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p19227_safety_0.smt2,UNSAT,,,,46.3384
+From_T2__s1.t2__p19554_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p19554_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2__p19770_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p19770_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2__p20077_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p20077_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2__p20269_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p20269_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.6604
+From_T2__s1.t2__p20978_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2__p20978_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2_fixed__p15185_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2_fixed__p15185_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2_fixed__p16092_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2_fixed__p16092_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),301.4093
+From_T2__s1.t2_fixed__p16609_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2_fixed__p16609_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2_fixed__p16952_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2_fixed__p16952_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__s1.t2_fixed__p17575_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__s1.t2_fixed__p17575_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__sas2.t2__p21311_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__sas2.t2__p21311_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3-filtered.t2__p21512_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3-filtered.t2__p21512_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3-filtered.t2__p21588_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3-filtered.t2__p21588_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3-filtered.t2__p21664_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3-filtered.t2__p21664_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3-filtered.t2__p21783_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3-filtered.t2__p21783_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3-new.t2__p21943_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3-new.t2__p21943_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3-new.t2__p22039_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3-new.t2__p22039_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3-new.t2_fixed__p21845_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3-new.t2_fixed__p21845_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3.t2__p22189_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3.t2__p22189_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3.t2__p22275_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3.t2__p22275_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-3.t2__p22377_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3.t2__p22377_safety_0.smt2,UNSOLVED,INTERRUPTED,,,236.7304
+From_T2__slayer-3.t2_fixed__terminationS_21_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-3.t2_fixed__terminationS_21_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-4-filtered.t2__p22478_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-4-filtered.t2__p22478_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-4-filtered.t2__p22581_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-4-filtered.t2__p22581_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-4-filtered.t2__p22686_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-4-filtered.t2__p22686_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-5-filtered.t2__p22783_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-5-filtered.t2__p22783_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-n1.t2__p23152_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-n1.t2__p23152_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-n1.t2_fixed__p23052_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-n1.t2_fixed__p23052_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__slayer-n2-filtered.t2__p23197_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-n2-filtered.t2__p23197_terminationG_0.smt2,UNSAT,,,,131.0352
+From_T2__slayer-n5-filtered.t2__p23367_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__slayer-n5-filtered.t2__p23367_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__small03.t2__p23522_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__small03.t2__p23522_terminationG_0.smt2,UNSAT,,,,3.5656
+From_T2__small14.t2__p23676_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__small14.t2__p23676_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__small16.t2__p23814_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__small16.t2__p23814_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__small35.t2__p24019_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__small35.t2__p24019_terminationG_0.smt2,UNSAT,,,,67.3365
+From_T2__spctrm.c.i.spctrm.pl.t2.fixed.t2__term_unfeasibility_9_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__spctrm.c.i.spctrm.pl.t2.fixed.t2__term_unfeasibility_9_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__streamserver-succeed.t2__p24601_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__streamserver-succeed.t2__p24601_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__streamserver-succeed.t2__p24736_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__streamserver-succeed.t2__p24736_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__streamserver-succeed.t2__p24817_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__streamserver-succeed.t2__p24817_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__streamserver.bug.t2_fixed__terminationS_3_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__streamserver.bug.t2_fixed__terminationS_3_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__svdcmp.c.i.svdcmp.pl.t2.fixed.t2__term_unfeasibility_8_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__svdcmp.c.i.svdcmp.pl.t2.fixed.t2__term_unfeasibility_8_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__svdcmp.c.i.svdcmp.pl.t2.fixed.t2__terminationS_4_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__svdcmp.c.i.svdcmp.pl.t2.fixed.t2__terminationS_4_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__svdcmp.c.i.svdcmp.pl.t2.nor.t2.rlgfixed.t2__terminationS_1_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__svdcmp.c.i.svdcmp.pl.t2.nor.t2.rlgfixed.t2__terminationS_1_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__svdcmp.c.i.svdcmp.pl.t2.nor.t2.rlgfixed.t2__terminationS_6_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__svdcmp.c.i.svdcmp.pl.t2.nor.t2.rlgfixed.t2__terminationS_6_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__tqli.c.i.tqli.pl.t2.fixed.t2__p25051_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__tqli.c.i.tqli.pl.t2.fixed.t2__p25051_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__tqli.c.i.tqli.pl.t2.nor.t2.rlgfixed.t2__terminationS_11_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__tqli.c.i.tqli.pl.t2.nor.t2.rlgfixed.t2__terminationS_11_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__tqli.t2_fixed__p25140_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__tqli.t2_fixed__p25140_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__traverse_seg.t2_fixed__term_unfeasibility_1_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__traverse_seg.t2_fixed__term_unfeasibility_1_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),320.5771
+From_T2__walk.t2__p25589_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__walk.t2__p25589_terminationG_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__wrong_loop.t2__p25736_terminationG_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__wrong_loop.t2__p25736_terminationG_0.smt2,UNSAT,,,,121.5197
+From_T2__zlib-adler32.c.t2__p25948_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__zlib-adler32.c.t2__p25948_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.0571
+From_T2__zlib-adler32.c.t2__p26155_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__zlib-adler32.c.t2__p26155_safety_0.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),306.8061
+From_T2__zlib-adler32.c.t2__p26353_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__zlib-adler32.c.t2__p26353_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__zlib-crc32-BYFOUR.c.t2__p26472_safety_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__zlib-crc32-BYFOUR.c.t2__p26472_safety_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+From_T2__zlib-crc32.c.t2__p26620_edge_closing_0,non-incremental/QF_NIA/20170427-VeryMax/ITS/From_T2__zlib-crc32.c.t2__p26620_edge_closing_0.smt2,UNSOLVED,TIMEOUT,,,330.0
+1037,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1037.smt2,UNSOLVED,TIMEOUT,,,330.0
+1079,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1079.smt2,UNSOLVED,TIMEOUT,,,330.0
+112,non-incremental/QF_NIA/20170427-VeryMax/SAT14/112.smt2,SAT,,,,218.4992
+1161,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1161.smt2,UNSOLVED,TIMEOUT,,,330.0
+1202,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1202.smt2,UNSOLVED,TIMEOUT,,,330.0
+1244,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1244.smt2,UNSOLVED,TIMEOUT,,,330.0
+1286,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1286.smt2,UNSOLVED,TIMEOUT,,,330.0
+1327,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1327.smt2,UNSOLVED,TIMEOUT,,,330.0
+1369,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1369.smt2,UNSOLVED,TIMEOUT,,,330.0
+141,non-incremental/QF_NIA/20170427-VeryMax/SAT14/141.smt2,UNSOLVED,TIMEOUT,,,330.0
+1451,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1451.smt2,UNSOLVED,TIMEOUT,,,330.0
+1493,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1493.smt2,UNSOLVED,TIMEOUT,,,330.0
+1534,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1534.smt2,UNSOLVED,TIMEOUT,,,330.0
+1576,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1576.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.1351
+1617,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1617.smt2,SAT,,,,285.7223
+1659,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1659.smt2,UNSOLVED,TIMEOUT,,,330.0
+170,non-incremental/QF_NIA/20170427-VeryMax/SAT14/170.smt2,UNSOLVED,TIMEOUT,,,330.0
+1741,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1741.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),320.6484
+1783,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1783.smt2,UNSOLVED,TIMEOUT,,,330.0
+1826,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1826.smt2,SAT,,,,249.2448
+1868,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1868.smt2,UNSOLVED,TIMEOUT,,,330.0
+1909,non-incremental/QF_NIA/20170427-VeryMax/SAT14/1909.smt2,SAT,,,,168.908
+209,non-incremental/QF_NIA/20170427-VeryMax/SAT14/209.smt2,SAT,,,,230.3378
+250,non-incremental/QF_NIA/20170427-VeryMax/SAT14/250.smt2,UNSOLVED,TIMEOUT,,,330.0
+292,non-incremental/QF_NIA/20170427-VeryMax/SAT14/292.smt2,UNSOLVED,TIMEOUT,,,330.0
+333,non-incremental/QF_NIA/20170427-VeryMax/SAT14/333.smt2,UNSOLVED,TIMEOUT,,,330.0
+375,non-incremental/QF_NIA/20170427-VeryMax/SAT14/375.smt2,UNSOLVED,TIMEOUT,,,330.0
+416,non-incremental/QF_NIA/20170427-VeryMax/SAT14/416.smt2,UNSOLVED,TIMEOUT,,,330.0
+458,non-incremental/QF_NIA/20170427-VeryMax/SAT14/458.smt2,UNSOLVED,TIMEOUT,,,330.0
+50,non-incremental/QF_NIA/20170427-VeryMax/SAT14/50.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),304.17
+541,non-incremental/QF_NIA/20170427-VeryMax/SAT14/541.smt2,UNSOLVED,TIMEOUT,,,330.0
+583,non-incremental/QF_NIA/20170427-VeryMax/SAT14/583.smt2,UNSOLVED,TIMEOUT,,,330.0
+625,non-incremental/QF_NIA/20170427-VeryMax/SAT14/625.smt2,UNSOLVED,TIMEOUT,,,330.0
+667,non-incremental/QF_NIA/20170427-VeryMax/SAT14/667.smt2,UNSOLVED,TIMEOUT,,,330.0
+709,non-incremental/QF_NIA/20170427-VeryMax/SAT14/709.smt2,UNSOLVED,TIMEOUT,,,330.0
+750,non-incremental/QF_NIA/20170427-VeryMax/SAT14/750.smt2,UNSOLVED,TIMEOUT,,,330.0
+793,non-incremental/QF_NIA/20170427-VeryMax/SAT14/793.smt2,UNSOLVED,TIMEOUT,,,330.0
+835,non-incremental/QF_NIA/20170427-VeryMax/SAT14/835.smt2,UNSOLVED,TIMEOUT,,,330.0
+877,non-incremental/QF_NIA/20170427-VeryMax/SAT14/877.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),316.9939
+919,non-incremental/QF_NIA/20170427-VeryMax/SAT14/919.smt2,UNSOLVED,TIMEOUT,,,330.0
+960,non-incremental/QF_NIA/20170427-VeryMax/SAT14/960.smt2,UNSOLVED,TIMEOUT,,,330.0
+inst4.ez,non-incremental/QF_NIA/2019-ezsmt/car/inst4.ez.smt2,SAT,,,,0.2639
+bresenham-ll_unwindbound50-O0,non-incremental/QF_NIA/20210219-Dartagnan/ReachSafety-Loops/bresenham-ll_unwindbound50-O0.smt2,UNSAT,,,,0.1756
+egcd-ll_valuebound1-O0,non-incremental/QF_NIA/20210219-Dartagnan/ReachSafety-Loops/egcd-ll_valuebound1-O0.smt2,UNSAT,,,,12.0879
+geo1-ll_unwindbound10-O0,non-incremental/QF_NIA/20210219-Dartagnan/ReachSafety-Loops/geo1-ll_unwindbound10-O0.smt2,UNSAT,,,,0.9143
+geo3-ll_unwindbound100-O0,non-incremental/QF_NIA/20210219-Dartagnan/ReachSafety-Loops/geo3-ll_unwindbound100-O0.smt2,UNSAT,,,,22.6386
+lcm1-O0,non-incremental/QF_NIA/20210219-Dartagnan/ReachSafety-Loops/lcm1-O0.smt2,UNSAT,,,,276.3789
+matrix-1-O0,non-incremental/QF_NIA/20210219-Dartagnan/ReachSafety-Loops/matrix-1-O0.smt2,UNSAT,,,,0.1743
+ps4-ll_valuebound100-O0,non-incremental/QF_NIA/20210219-Dartagnan/ReachSafety-Loops/ps4-ll_valuebound100-O0.smt2,UNSAT,,,,3.5745
+sqrt1-ll_valuebound2-O0,non-incremental/QF_NIA/20210219-Dartagnan/ReachSafety-Loops/sqrt1-ll_valuebound2-O0.smt2,UNSAT,,,,8.2383
+MS_04,non-incremental/QF_NIA/20220315-MathProblems/MS_04.smt2,UNSOLVED,TIMEOUT,,,330.0
+SQ_07,non-incremental/QF_NIA/20220315-MathProblems/SQ_07.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0041,non-incremental/QF_NIA/20220315-MathProblems/STC_0041.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),307.7994
+STC_0087,non-incremental/QF_NIA/20220315-MathProblems/STC_0087.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0133,non-incremental/QF_NIA/20220315-MathProblems/STC_0133.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0179,non-incremental/QF_NIA/20220315-MathProblems/STC_0179.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0225,non-incremental/QF_NIA/20220315-MathProblems/STC_0225.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0271,non-incremental/QF_NIA/20220315-MathProblems/STC_0271.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0317,non-incremental/QF_NIA/20220315-MathProblems/STC_0317.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0363,non-incremental/QF_NIA/20220315-MathProblems/STC_0363.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),306.3256
+STC_0409,non-incremental/QF_NIA/20220315-MathProblems/STC_0409.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0455,non-incremental/QF_NIA/20220315-MathProblems/STC_0455.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0501,non-incremental/QF_NIA/20220315-MathProblems/STC_0501.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT) | (incomplete TIMEOUT),322.4495
+STC_0547,non-incremental/QF_NIA/20220315-MathProblems/STC_0547.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0593,non-incremental/QF_NIA/20220315-MathProblems/STC_0593.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0639,non-incremental/QF_NIA/20220315-MathProblems/STC_0639.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),301.6738
+STC_0685,non-incremental/QF_NIA/20220315-MathProblems/STC_0685.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),301.3581
+STC_0731,non-incremental/QF_NIA/20220315-MathProblems/STC_0731.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0777,non-incremental/QF_NIA/20220315-MathProblems/STC_0777.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0823,non-incremental/QF_NIA/20220315-MathProblems/STC_0823.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0869,non-incremental/QF_NIA/20220315-MathProblems/STC_0869.smt2,UNSOLVED,TIMEOUT,,,330.0
+STC_0915,non-incremental/QF_NIA/20220315-MathProblems/STC_0915.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),307.8664
+STC_0961,non-incremental/QF_NIA/20220315-MathProblems/STC_0961.smt2,UNSOLVED,TIMEOUT,,,330.0
+TA_07,non-incremental/QF_NIA/20220315-MathProblems/TA_07.smt2,UNSOLVED,TIMEOUT,,,330.0
+ps5-ll.c_12,non-incremental/QF_NIA/20230321-UltimateAutomizerSvcomp2023/ps5-ll.c_12.smt2,UNSOLVED,TIMEOUT,,,330.0
+A_1,non-incremental/QF_NIA/20250331-elster/A_1.smt2,SAT,,,,29.9649
+aproveSMT1074794681419974085,non-incremental/QF_NIA/AProVE/aproveSMT1074794681419974085.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),305.6485
+aproveSMT1185795586397166796,non-incremental/QF_NIA/AProVE/aproveSMT1185795586397166796.smt2,UNSAT,,,,0.7824
+aproveSMT1302492464160038682,non-incremental/QF_NIA/AProVE/aproveSMT1302492464160038682.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT1439199208732245123,non-incremental/QF_NIA/AProVE/aproveSMT1439199208732245123.smt2,SAT,,,,27.0625
+aproveSMT1557215903627424869,non-incremental/QF_NIA/AProVE/aproveSMT1557215903627424869.smt2,SAT,,,,0.0308
+aproveSMT1704515351751905084,non-incremental/QF_NIA/AProVE/aproveSMT1704515351751905084.smt2,SAT,,,,0.0704
+aproveSMT1850337795300350182,non-incremental/QF_NIA/AProVE/aproveSMT1850337795300350182.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT1988989355889096288,non-incremental/QF_NIA/AProVE/aproveSMT1988989355889096288.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT2125412309997256252,non-incremental/QF_NIA/AProVE/aproveSMT2125412309997256252.smt2,SAT,,,,0.0565
+aproveSMT2279546529930018049,non-incremental/QF_NIA/AProVE/aproveSMT2279546529930018049.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT2432885399846559546,non-incremental/QF_NIA/AProVE/aproveSMT2432885399846559546.smt2,SAT,,,,0.0254
+aproveSMT2589880449664279506,non-incremental/QF_NIA/AProVE/aproveSMT2589880449664279506.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),319.9593
+aproveSMT2748583918758924107,non-incremental/QF_NIA/AProVE/aproveSMT2748583918758924107.smt2,SAT,,,,0.0224
+aproveSMT2918781640780211770,non-incremental/QF_NIA/AProVE/aproveSMT2918781640780211770.smt2,SAT,,,,2.1787
+aproveSMT3033966919233248917,non-incremental/QF_NIA/AProVE/aproveSMT3033966919233248917.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT3199946023357429489,non-incremental/QF_NIA/AProVE/aproveSMT3199946023357429489.smt2,UNSAT,,,,1.7641
+aproveSMT3360153207199533662,non-incremental/QF_NIA/AProVE/aproveSMT3360153207199533662.smt2,SAT,,,,0.0419
+aproveSMT3517366479756143328,non-incremental/QF_NIA/AProVE/aproveSMT3517366479756143328.smt2,SAT,,,,0.443
+aproveSMT3683335561371732007,non-incremental/QF_NIA/AProVE/aproveSMT3683335561371732007.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT3843344632833166760,non-incremental/QF_NIA/AProVE/aproveSMT3843344632833166760.smt2,UNSAT,,,,0.6341
+aproveSMT4015411381612320072,non-incremental/QF_NIA/AProVE/aproveSMT4015411381612320072.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),301.1314
+aproveSMT4199001027766835855,non-incremental/QF_NIA/AProVE/aproveSMT4199001027766835855.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT435823089065508123,non-incremental/QF_NIA/AProVE/aproveSMT435823089065508123.smt2,SAT,,,,0.022
+aproveSMT4533164393640558228,non-incremental/QF_NIA/AProVE/aproveSMT4533164393640558228.smt2,SAT,,,,0.7127
+aproveSMT4707168130557868735,non-incremental/QF_NIA/AProVE/aproveSMT4707168130557868735.smt2,SAT,,,,0.0253
+aproveSMT4811560557018751597,non-incremental/QF_NIA/AProVE/aproveSMT4811560557018751597.smt2,SAT,,,,0.0289
+aproveSMT4943998898664793584,non-incremental/QF_NIA/AProVE/aproveSMT4943998898664793584.smt2,UNSAT,,,,55.1966
+aproveSMT5086027414284613682,non-incremental/QF_NIA/AProVE/aproveSMT5086027414284613682.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT5242504619130156360,non-incremental/QF_NIA/AProVE/aproveSMT5242504619130156360.smt2,SAT,,,,0.1258
+aproveSMT5497524991009414511,non-incremental/QF_NIA/AProVE/aproveSMT5497524991009414511.smt2,UNSAT,,,,5.9356
+aproveSMT5654344566005987038,non-incremental/QF_NIA/AProVE/aproveSMT5654344566005987038.smt2,UNSAT,,,,18.5186
+aproveSMT5831669580987709257,non-incremental/QF_NIA/AProVE/aproveSMT5831669580987709257.smt2,SAT,,,,0.0432
+aproveSMT5989587704234446991,non-incremental/QF_NIA/AProVE/aproveSMT5989587704234446991.smt2,SAT,,,,5.291
+aproveSMT6150417374100282586,non-incremental/QF_NIA/AProVE/aproveSMT6150417374100282586.smt2,SAT,,,,52.0101
+aproveSMT631522069102421041,non-incremental/QF_NIA/AProVE/aproveSMT631522069102421041.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT6468399440372825592,non-incremental/QF_NIA/AProVE/aproveSMT6468399440372825592.smt2,SAT,,,,1.5794
+aproveSMT6623173011989304652,non-incremental/QF_NIA/AProVE/aproveSMT6623173011989304652.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT6773786676077304326,non-incremental/QF_NIA/AProVE/aproveSMT6773786676077304326.smt2,SAT,,,,0.2538
+aproveSMT6930850598739558281,non-incremental/QF_NIA/AProVE/aproveSMT6930850598739558281.smt2,UNSAT,,,,14.4301
+aproveSMT7138309997690484151,non-incremental/QF_NIA/AProVE/aproveSMT7138309997690484151.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT73007874289274487,non-incremental/QF_NIA/AProVE/aproveSMT73007874289274487.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT7454102767909536610,non-incremental/QF_NIA/AProVE/aproveSMT7454102767909536610.smt2,SAT,,,,7.4008
+aproveSMT7616572527824307499,non-incremental/QF_NIA/AProVE/aproveSMT7616572527824307499.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),301.1564
+aproveSMT7754412700367483170,non-incremental/QF_NIA/AProVE/aproveSMT7754412700367483170.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT7955388010732821599,non-incremental/QF_NIA/AProVE/aproveSMT7955388010732821599.smt2,SAT,,,,14.3689
+aproveSMT8120783453179243473,non-incremental/QF_NIA/AProVE/aproveSMT8120783453179243473.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT8299602970754167349,non-incremental/QF_NIA/AProVE/aproveSMT8299602970754167349.smt2,SAT,,,,25.4644
+aproveSMT8505973648273075649,non-incremental/QF_NIA/AProVE/aproveSMT8505973648273075649.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT8677323562739420602,non-incremental/QF_NIA/AProVE/aproveSMT8677323562739420602.smt2,SAT,,,,0.0279
+aproveSMT8841880443091881918,non-incremental/QF_NIA/AProVE/aproveSMT8841880443091881918.smt2,UNSOLVED,TIMEOUT,,,330.0
+aproveSMT9035316736756745759,non-incremental/QF_NIA/AProVE/aproveSMT9035316736756745759.smt2,SAT,,,,0.0296
+aproveSMT9190978503231516253,non-incremental/QF_NIA/AProVE/aproveSMT9190978503231516253.smt2,UNSOLVED,TIMEOUT,,,330.0
+ChenFlurMukhopadhyay-SAS2012-Ex2.13_true-termination.c_Iteration1_Loop+nonterminationTemplate_0,non-incremental/QF_NIA/LassoRanker/ChenFlurMukhopadhyay-SAS2012-Ex2.13_true-termination.c_Iteration1_Loop+nonterminationTemplate_0.smt2,UNSAT,,,,0.892
+PastaB4_true-termination.c_Iteration1_Loop+nonterminationTemplate_0,non-incremental/QF_NIA/LassoRanker/PastaB4_true-termination.c_Iteration1_Loop+nonterminationTemplate_0.smt2,UNSAT,,,,0.0271
+linear_sea.ch_true-unreach-call.i_75,non-incremental/QF_NIA/UltimateAutomizer/linear_sea.ch_true-unreach-call.i_75.smt2,UNSAT,,,,0.0182
+problem-000013.cvc.1,non-incremental/QF_NIA/calypto/problem-000013.cvc.1.smt2,SAT,,,,3.1218
+problem-000144.cvc.1,non-incremental/QF_NIA/calypto/problem-000144.cvc.1.smt2,SAT,,,,0.1568
+problem-002451.cvc.1,non-incremental/QF_NIA/calypto/problem-002451.cvc.1.smt2,UNSAT,,,,0.0222
+problem-006496.cvc.1,non-incremental/QF_NIA/calypto/problem-006496.cvc.1.smt2,UNSOLVED,TIMEOUT,,,330.0
+term-6zE855,non-incremental/QF_NIA/leipzig/term-6zE855.smt2,UNSOLVED,TIMEOUT,,,330.0
+term-OWehGq,non-incremental/QF_NIA/leipzig/term-OWehGq.smt2,UNSOLVED,TIMEOUT,,,330.0
+term-gHq3ie,non-incremental/QF_NIA/leipzig/term-gHq3ie.smt2,UNSOLVED,TIMEOUT,,,330.0
+term-vmxeK5,non-incremental/QF_NIA/leipzig/term-vmxeK5.smt2,UNSOLVED,TIMEOUT,,,330.0
+123,non-incremental/QF_NIA/mcm/123.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.0916
+165,non-incremental/QF_NIA/mcm/165.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.2271
+41,non-incremental/QF_NIA/mcm/41.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.0646
+87,non-incremental/QF_NIA/mcm/87.smt2,UNSOLVED,TIMEOUT,(:reason-unknown timeout),(incomplete TIMEOUT),300.0498
+SUMMARY,,SAT:39 UNSAT:34 UNKNOWN:0 UNSOLVED:481,,,,160077.5143
